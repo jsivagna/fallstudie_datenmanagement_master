@@ -27,6 +27,7 @@ dwh/       Quelldaten für Szenario C (DWH-Verdichtung)
 | `praxis_bergblick_export.xml` | XML mit Namespace | ~232 Patienten + 150 Behandlungen, netto + MwSt |
 | `zielschema.sql` | PostgreSQL-DDL | Verbund-Zielschema |
 | `gold_cluster.csv` | CSV | **Goldstandard:** wahre Cluster-Zuordnungen für Auswertung |
+| `beispiel_embeddings.py` | Python | Startvorlage für Szenario B: Embeddings mit Ollama + DuckDB-VSS berechnen, speichern, Kandidatenpaare ermitteln |
 
 Volumen: **916 Kunden, 600 Behandlungen, 113 Cluster mit Dubletten**.
 
